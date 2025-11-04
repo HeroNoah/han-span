@@ -3,7 +3,7 @@
  * 맑은 고딕 폰트 기준 텍스트 너비 계산 라이브러리
  */
 
-const { loadWidthTable } = require('@han-span/widths');
+const { loadWidthTable } = require('@log-er/han-span-widths');
 
 /**
  * HanSpanCalculator 클래스

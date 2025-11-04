@@ -1,8 +1,13 @@
 {
 	"name": "han-span",
-	"version": "0.0.0",
-	"private": true,
+	"version": "1.0.0",
 	"description": "한국어 가변폭 폰트(맑은 고딕) 텍스트 너비 예측 라이브러리",
+	"main": "index.js",
+	"types": "index.d.ts",
+	"files": [
+		"index.js",
+		"index.d.ts"
+	],
 	"workspaces": [
 		"packages/*"
 	],
@@ -12,10 +17,24 @@
 		"build": "lerna run build",
 		"test": "lerna run test"
 	},
+	"dependencies": {
+		"@log-er/han-span-calculator": "^1.0.0"
+	},
 	"devDependencies": {
 		"lerna": "^8.0.0"
 	},
 	"engines": {
 		"node": ">=18.0.0"
-	}
+	},
+	"keywords": [
+		"font",
+		"width",
+		"korean",
+		"text-width",
+		"malgun-gothic",
+		"한글",
+		"폰트",
+		"너비"
+	],
+	"license": "MIT"
 }

@@ -1,6 +1,6 @@
 {
-  "name": "@han-span/calculator",
-  "version": "0.0.0",
+  "name": "@log-er/han-span-calculator",
+  "version": "1.0.0",
   "description": "맑은 고딕 폰트 기준 텍스트 너비 계산 라이브러리",
   "main": "index.js",
   "types": "index.d.ts",
@@ -21,7 +21,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@han-span/widths": "*"
+    "@log-er/han-span-widths": "^1.0.0"
   }
 }
 
