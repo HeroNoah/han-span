@@ -1,0 +1,23 @@
+{
+  "name": "@han-span/builder",
+  "version": "0.0.0",
+  "description": "맑은 고딕 폰트 너비 측정 스크립트 (Puppeteer 기반)",
+  "main": "index.js",
+  "scripts": {
+    "build": "node index.js",
+    "build:12": "node index.js 12",
+    "build:14": "node index.js 14"
+  },
+  "keywords": [
+    "font",
+    "width",
+    "measurement",
+    "puppeteer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}
+

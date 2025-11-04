@@ -1,0 +1,21 @@
+{
+	"name": "han-span",
+	"version": "0.0.0",
+	"private": true,
+	"description": "한국어 가변폭 폰트(맑은 고딕) 텍스트 너비 예측 라이브러리",
+	"workspaces": [
+		"packages/*"
+	],
+	"scripts": {
+		"bootstrap": "npm install",
+		"clean": "lerna clean",
+		"build": "lerna run build",
+		"test": "lerna run test"
+	},
+	"devDependencies": {
+		"lerna": "^8.0.0"
+	},
+	"engines": {
+		"node": ">=18.0.0"
+	}
+}

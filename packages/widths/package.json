@@ -1,0 +1,24 @@
+{
+  "name": "@han-span/widths",
+  "version": "0.0.0",
+  "description": "맑은 고딕 폰트 너비 테이블 데이터 저장소",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "*.json",
+    "*.js",
+    "*.d.ts"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "font",
+    "width",
+    "korean",
+    "malgun-gothic"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

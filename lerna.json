@@ -1,0 +1,15 @@
+{
+	"version": "independent",
+	"npmClient": "npm",
+	"command": {
+		"bootstrap": {
+			"ignore": "component-*",
+			"npmClientArgs": ["--no-package-lock"]
+		},
+		"publish": {
+			"ignoreChanges": ["*.md", "*.test.ts", "*.spec.ts"],
+			"message": "chore(release): publish"
+		}
+	},
+	"packages": ["packages/*"]
+}
